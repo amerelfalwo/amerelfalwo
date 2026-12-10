@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="96" viewBox="0 0 960 96" role="img" aria-label="Amir Elrefai — Footer">
+  <rect x="0.5" y="0.5" width="959" height="95" rx="12" fill="#0B0B0C" stroke="#26262A" stroke-width="1"/>
+
+  <!-- Left Brand Block -->
+  <g transform="translate(28, 30) scale(0.75)">
+    <rect width="48" height="48" rx="10" fill="#141416" stroke="#26262A" stroke-width="1.4"/>
+    <path d="M13 36L24 12L35 36" fill="none" stroke="#F4F4F5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M17.5 25.5H30.5" fill="none" stroke="#F4F4F5" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+  <text x="78" y="45" font-family="'Inter', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600" fill="#F4F4F5" letter-spacing="-0.2">Amir Elrefai</text>
+  <text x="78" y="63" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8E8E96" letter-spacing="1.4">AI ENGINEER &amp; SYSTEMS ANALYST</text>
+
+  <!-- Right Metadata Block -->
+  <text x="932" y="45" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#D4D4D8" letter-spacing="0.8">DEEP LEARNING · COMPUTER VISION · GENAI &amp; RAG</text>
+  <text x="932" y="63" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#76767F" letter-spacing="0.8">© 2026 AMIR ELREFAI · MANSOURA, EGYPT · amir-elrifai.vercel.app</text>
+</svg>

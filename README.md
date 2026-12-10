@@ -1,136 +1,257 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Amir Elfalw - AI Engineer"/>
+  <a href="https://amir-elrifai.vercel.app/">
+    <img src="assets/banner.svg" width="100%" alt="Amir Elrefai — AI Engineer &amp; Systems Analyst"/>
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=05D9E8&center=true&vCenter=true&width=680&lines=Agentic+RAG+Pipelines+%7C+Autonomous+LLM+Agents;Deep+Learning+%7C+Computer+Vision+%7C+Medical+AI;Production+FastAPI+%7C+Docker+%7C+Microservices" alt="Typing animation"/>
+  <a href="https://amir-elrifai.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-F4F4F5?style=for-the-badge&logo=vercel&logoColor=0B0B0C" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/amir-elrefai-b3a3212b8/"><img src="https://img.shields.io/badge/LinkedIn-141416?style=for-the-badge&logo=linkedin&logoColor=F4F4F5" alt="LinkedIn"/></a>
+  <a href="mailto:amir.elrefai.dev@gmail.com"><img src="https://img.shields.io/badge/Email-141416?style=for-the-badge&logo=gmail&logoColor=F4F4F5" alt="Email"/></a>
+  <a href="https://x.com/Amirelfalw"><img src="https://img.shields.io/badge/X-141416?style=for-the-badge&logo=x&logoColor=F4F4F5" alt="X"/></a>
+  <a href="https://www.facebook.com/amir.elref3i"><img src="https://img.shields.io/badge/Facebook-141416?style=for-the-badge&logo=facebook&logoColor=F4F4F5" alt="Facebook"/></a>
+  <a href="https://www.instagram.com/amir.elref3i/"><img src="https://img.shields.io/badge/Instagram-141416?style=for-the-badge&logo=instagram&logoColor=F4F4F5" alt="Instagram"/></a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/amir-elfalw-b3a3212b8/"><img src="https://img.shields.io/badge/LinkedIn-0D0221?style=for-the-badge&logo=linkedin&logoColor=05D9E8" alt="LinkedIn"/></a>
-  <a href="https://github.com/amerelfalwo"><img src="https://img.shields.io/badge/GitHub-0D0221?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="GitHub"/></a>
-  <a href="https://amerelfalwo.github.io"><img src="https://img.shields.io/badge/Portfolio-0D0221?style=for-the-badge&logo=googlechrome&logoColor=F9F002" alt="Portfolio"/></a>
-  <a href="https://x.com/Amirelfalw"><img src="https://img.shields.io/badge/X-0D0221?style=for-the-badge&logo=x&logoColor=F8FAFC" alt="X"/></a>
-  <a href="https://facebook.com/amerelfalwon"><img src="https://img.shields.io/badge/Facebook-0D0221?style=for-the-badge&logo=facebook&logoColor=B967FF" alt="Facebook"/></a>
-  <a href="https://www.instagram.com/amir.elref3i/"><img src="https://img.shields.io/badge/Instagram-0D0221?style=for-the-badge&logo=instagram&logoColor=FF2A6D" alt="Instagram"/></a>
+  <img src="assets/divider.svg" width="100%" alt=""/>
 </p>
-
-
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&customColorList=0,FF2A6D,05D9E8,B967FF&height=3&section=header" width="100%" alt=""/></p>
-
-<h2 align="center">// ABOUT</h2>
-
-<table align="center">
-  <tr><td><code>ROLE</code></td><td>AI Engineer specializing in GenAI (RAG & Autonomous Agents), Computer Vision, and Full-Stack Integration</td></tr>
-  <tr><td><code>STACK</code></td><td>Python, PyTorch, LangChain, LangGraph, FastAPI, Docker, Qdrant, React, PostgreSQL</td></tr>
-  <tr><td><code>EDU</code></td><td>Faculty of Computer and Information Sciences, Mansoura University (Class of 2026)</td></tr>
-  <tr><td><code>STATUS</code></td><td>Open to AI Engineer / ML Engineer roles</td></tr>
-  <tr><td><code>CONTACT</code></td><td><a href="https://www.linkedin.com/in/amir-elfalw-b3a3212b8/">Connect on LinkedIn</a></td></tr>
-</table>
-
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&customColorList=0,FF2A6D,05D9E8,B967FF&height=3&section=header" width="100%" alt=""/></p>
-
-<h2 align="center">// TECH_STACK</h2>
 
 <p align="center">
-  <img src="assets/skills-orbit.svg" width="100%" alt="Skills and tools: Python, C++, SQL, JavaScript, TypeScript, C#, PyTorch, TensorFlow, Keras, Scikit-Learn, XGBoost, OpenCV, Pandas, NumPy, ONNX, Hugging Face, LangChain, LangGraph, LlamaIndex, CrewAI, FastAPI, Node.js, .NET, React, Next.js, Tailwind, PostgreSQL, MongoDB, Qdrant, Docker, Git, uv, Linux, Ubuntu"/>
+  <sub><code>● PROFILE</code></sub><br/>
+  <strong>About me</strong>
 </p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&customColorList=0,FF2A6D,05D9E8,B967FF&height=3&section=header" width="100%" alt=""/></p>
+> I build deep learning, medical computer vision, and autonomous agent systems, and structure them with **Clean Architecture** so domain logic stays decoupled from frameworks, APIs, and storage.
 
-<h2 align="center">// FEATURED_PROJECTS</h2>
-
-<table align="center">
+<table align="center" width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <b>Multi-Agent E-Commerce Procurement</b><br/>
-      <sub><code>PROBLEM</code> Manual product sourcing across suppliers is slow and inefficient.</sub><br/>
-      <sub><code>SOLUTION</code> Autonomous 4-agent CrewAI pipeline with Groq for web search, supplier evaluation, and executive reports.</sub><br/>
-      <sub><code>STACK</code> CrewAI · Gemini · Groq · Python</sub><br/>
-      <sub><code>LINK</code> <a href="https://github.com/amerelfalwo/search_agent_crew"><b>View Repository ↗</b></a></sub>
-    </td>
-    <td width="50%" valign="top">
-      <b>Guardrailed Healthcare Chatbot</b><br/>
-      <sub><code>PROBLEM</code> Medical conversational agents require strict privacy, PII protection, and medical boundaries.</sub><br/>
-      <sub><code>SOLUTION</code> LangChain agent featuring PII redaction, clinical safety guardrails, and human-in-the-loop fallback.</sub><br/>
-      <sub><code>STACK</code> LangChain · FastAPI · Docker · Redis</sub><br/>
-      <sub><code>LINK</code> <a href="https://github.com/amerelfalwo/Chat-Assistant"><b>View Repository ↗</b></a></sub>
-    </td>
+    <td width="18%"><code>ROLE</code></td>
+    <td>AI &amp; Software Engineer — Deep Learning, Medical Computer Vision, Generative AI &amp; Clean Architecture</td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <b>Agentic Memory & RAG Assistant</b><br/>
-      <sub><code>PROBLEM</code> Long conversations lose semantic context without persistent memory across sessions.</sub><br/>
-      <sub><code>SOLUTION</code> Stateful LangGraph workflow with long-term memory graph, vector search, and dynamic tool calling.</sub><br/>
-      <sub><code>STACK</code> LangGraph · LangChain · Qdrant · PostgreSQL</sub><br/>
-      <sub><code>LINK</code> <a href="https://github.com/amerelfalwo/agentic_memory"><b>View Repository ↗</b></a></sub>
-    </td>
-    <td width="50%" valign="top">
-      <b>Brain Tumour MRI Detection</b><br/>
-      <sub><code>PROBLEM</code> Manual segmentation of brain lesions in MRI scans is time-critical and labor-intensive.</sub><br/>
-      <sub><code>SOLUTION</code> Deep learning segmentation & classification model delivering high accuracy across multi-modal MRI scans.</sub><br/>
-      <sub><code>STACK</code> PyTorch · OpenCV · Scikit-Learn · Python</sub><br/>
-      <sub><code>LINK</code> <a href="https://github.com/amerelfalwo/Brain-Tumour"><b>View Repository ↗</b></a></sub>
-    </td>
+    <td><code>FOCUS</code></td>
+    <td>LangGraph multi-agent workflows, Vectorless &amp; Hybrid RAG, LoRA fine-tuning, PyTorch / YOLO26s CV pipelines</td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <b>Thyroid Cancer Decision Support (ThyraXCDSS)</b><br/>
-      <sub><code>PROBLEM</code> Pre-operative risk assessment of thyroid nodules from complex clinical parameters.</sub><br/>
-      <sub><code>SOLUTION</code> Machine learning clinical decision support model for high-sensitivity malignancy risk prediction.</sub><br/>
-      <sub><code>STACK</code> Scikit-Learn · XGBoost · Pandas · Python</sub><br/>
-      <sub><code>LINK</code> <a href="https://github.com/amerelfalwo/ThyraXCDSS"><b>View Repository ↗</b></a></sub>
-    </td>
-    <td width="50%" valign="top">
-      <b>PageIndex Hierarchical RAG</b><br/>
-      <sub><code>PROBLEM</code> Standard chunking destroys hierarchical structure and cross-section context in enterprise reports.</sub><br/>
-      <sub><code>SOLUTION</code> Document structure-aware RAG pipeline preserving index trees and section relations for precise retrieval.</sub><br/>
-      <sub><code>STACK</code> LangChain · PostgreSQL · pgvector · FastAPI</sub><br/>
-      <sub><code>LINK</code> <a href="https://github.com/amerelfalwo/pageindex_RAG"><b>View Repository ↗</b></a></sub>
-    </td>
+    <td><code>BACKEND</code></td>
+    <td>Python, FastAPI, Clean Architecture / DDD, PostgreSQL (pgvector), MongoDB, Weaviate, Docker</td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <b>Multi-Tenant SaaS / ERP System</b><br/>
-      <sub><code>PROBLEM</code> Enterprise management platforms struggle to isolate multi-tenant data securely at scale.</sub><br/>
-      <sub><code>SOLUTION</code> Modular ERP backend featuring tenant isolation, automated accounting workflows, and decoupled APIs.</sub><br/>
-      <sub><code>STACK</code> Python · FastAPI · PostgreSQL · Docker</sub><br/>
-      <sub><code>LINK</code> <a href="https://github.com/amerelfalwo/ERB_System"><b>View Repository ↗</b></a></sub>
-    </td>
-    <td width="50%" valign="top">
-      <b>Interactive Developer Portfolio</b><br/>
-      <sub><code>PROBLEM</code> Static CVs fail to demonstrate visual excellence, systems capability, and interactive depth.</sub><br/>
-      <sub><code>SOLUTION</code> Modern cyberpunk portfolio with dynamic SVG constellations, particle mechanics, and responsive design.</sub><br/>
-      <sub><code>STACK</code> Next.js · TypeScript · Tailwind CSS · Vercel</sub><br/>
-      <sub><code>LINK</code> <a href="https://github.com/amerelfalwo/my_portfolio"><b>View Repository ↗</b></a></sub>
-    </td>
+    <td><code>EDUCATION</code></td>
+    <td>B.Sc. Computer &amp; Information Sciences (IT Major, Very Good Honors) — Mansoura University (2022–2026)</td>
+  </tr>
+  <tr>
+    <td><code>STATUS</code></td>
+    <td>Available for AI Engineering, Computer Vision, GenAI/RAG &amp; Systems Architecture roles (Remote · Hybrid · Onsite)</td>
+  </tr>
+  <tr>
+    <td><code>PORTFOLIO</code></td>
+    <td><a href="https://amir-elrifai.vercel.app/"><b>amir-elrifai.vercel.app ↗</b></a> &nbsp;·&nbsp; <a href="https://amir-elrifai.vercel.app/llms.txt"><code>llms.txt ↗</code></a></td>
   </tr>
 </table>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&customColorList=0,FF2A6D,05D9E8,B967FF&height=3&section=header" width="100%" alt=""/></p>
-
-<h2 align="center">// STATS</h2>
-
 <p align="center">
-  <img height="170" src="https://github-readme-stats-one-bice.vercel.app/api?username=amerelfalwo&show_icons=true&include_all_commits=true&count_private=true&theme=synthwave&hide_border=true&bg_color=0D0221&title_color=05D9E8&icon_color=FF2A6D&text_color=F8FAFC" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=amerelfalwo&layout=compact&langs_count=8&theme=synthwave&hide_border=true&bg_color=0D0221&title_color=05D9E8&icon_color=FF2A6D&text_color=F8FAFC" alt="Top languages"/>
+  <img src="assets/divider.svg" width="100%" alt=""/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=amerelfalwo&background=0D0221&ring=FF2A6D&fire=F9F002&currStreakLabel=05D9E8&sideLabels=B967FF&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8&hide_border=true" alt="GitHub streak"/>
+  <sub><code>● TRAININGS &amp; INTERNSHIPS</code></sub><br/>
+  <strong>Hands-on Experience</strong>
 </p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&customColorList=0,FF2A6D,05D9E8,B967FF&height=3&section=header" width="100%" alt=""/></p>
+<table align="center" width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="6%"><code>#</code></th>
+      <th align="left" width="35%">Program</th>
+      <th align="left" width="26%">Organization</th>
+      <th align="left" width="20%">Focus</th>
+      <th align="left" width="13%">Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>01</code></td>
+      <td><b>Natural Language Processing Internship</b></td>
+      <td>Elevvo (Elevvo Pathways)</td>
+      <td><sub>Transformers · Sequence Modeling</sub></td>
+      <td><code>●&nbsp;Active</code></td>
+    </tr>
+    <tr>
+      <td><code>02</code></td>
+      <td><b>ML Engineer Intern (AI Fluent Track)</b></td>
+      <td>FlyRank AI</td>
+      <td><sub>GenAI · GEO · FastAPI</sub></td>
+      <td><code>●&nbsp;Active</code></td>
+    </tr>
+    <tr>
+      <td><code>03</code></td>
+      <td><b>LLMOps (Large Language Model Operations)</b></td>
+      <td>DeepLearning.AI &amp; Google Cloud</td>
+      <td><sub>SFT · CI/CD · GCP Monitoring</sub></td>
+      <td><sub>Completed</sub></td>
+    </tr>
+    <tr>
+      <td><code>04</code></td>
+      <td><b>Natural Language Solutions in Azure</b></td>
+      <td>Microsoft Azure / Learn</td>
+      <td><sub>Conversational AI · Azure AI</sub></td>
+      <td><sub>Completed</sub></td>
+    </tr>
+    <tr>
+      <td><code>05</code></td>
+      <td><b>AI Workflow Automation with n8n</b></td>
+      <td>Google Developer Groups (GDG)</td>
+      <td><sub>Event-Driven Agentic Flows</sub></td>
+      <td><sub>Completed</sub></td>
+    </tr>
+    <tr>
+      <td><code>06</code></td>
+      <td><b>Applied Data Science, DL &amp; MLOps Track</b></td>
+      <td>Digital Egypt Pioneers (DEPI)</td>
+      <td><sub>Deep Learning · CV · MLOps</sub></td>
+      <td><sub>Completed</sub></td>
+    </tr>
+  </tbody>
+</table>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/amir-elfalw-b3a3212b8/"><img src="https://img.shields.io/badge/LinkedIn-0D0221?style=for-the-badge&logo=linkedin&logoColor=05D9E8" alt="LinkedIn"/></a>
-  <a href="https://github.com/amerelfalwo"><img src="https://img.shields.io/badge/GitHub-0D0221?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="GitHub"/></a>
-  <a href="https://amerelfalwo.github.io"><img src="https://img.shields.io/badge/Portfolio-0D0221?style=for-the-badge&logo=googlechrome&logoColor=F9F002" alt="Portfolio"/></a>
-  <a href="https://x.com/Amirelfalw"><img src="https://img.shields.io/badge/X-0D0221?style=for-the-badge&logo=x&logoColor=F8FAFC" alt="X"/></a>
-  <a href="https://facebook.com/amerelfalwon"><img src="https://img.shields.io/badge/Facebook-0D0221?style=for-the-badge&logo=facebook&logoColor=B967FF" alt="Facebook"/></a>
-  <a href="https://www.instagram.com/amir.elref3i/"><img src="https://img.shields.io/badge/Instagram-0D0221?style=for-the-badge&logo=instagram&logoColor=FF2A6D" alt="Instagram"/></a>
+  <img src="assets/divider.svg" width="100%" alt=""/>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2A6D,50:B967FF,100:05D9E8&height=120&section=footer" width="100%" alt=""/>
+  <img src="assets/skills-shelves.svg" width="100%" alt="Technologies and tools across four architectural shelves: AI Deep Learning and Computer Vision, Generative AI and Agentic Workflows, Backend and Systems Engineering, and Web and Frontend Development"/>
+</p>
+
+<p align="center">
+  <img src="assets/divider.svg" width="100%" alt=""/>
+</p>
+
+<p align="center">
+  <sub><code>● PROJECTS</code></sub><br/>
+  <strong>Latest Works</strong>
+</p>
+
+<table align="center" width="100%">
+  <tr>
+    <td colspan="2" valign="top">
+      <code>01</code> &nbsp;<code>● FEATURED</code> &nbsp; <b>ThyraX — Thyroid Cancer Clinical Decision Support System</b><br/>
+      <sub>Multimodal biomedical deep learning pipeline trained across <b>11,545 thyroid ultrasound scans</b>, benchmarking Attention U-Net (<b>0.83 Dice</b>), EfficientNet-B4 (<b>95% accuracy</b>), and FNAC CNN (<b>~96% val accuracy, AUC ~0.99</b>), cutting repeat inference latency from <b>~34s to ~6s</b> via async ONNX Runtime workers.</sub><br/>
+      <sub><code>STACK</code> PyTorch · FastAPI · ONNX Runtime · Docker · RabbitMQ · Celery · Redis</sub><br/>
+      <sub><a href="https://amir-elrifai.vercel.app/projects/6ad9ac7eb1b2b6ec8a3d9936"><b>Case Study ↗</b></a> &nbsp;·&nbsp; <a href="https://thyrax.site"><b>Live Demo ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/amerelfalwo/ThyraXCDSS"><b>Repository ↗</b></a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <code>02</code> &nbsp; <b>ShelfGap AI — Retail Shelf Gap Detection</b><br/>
+      <sub>Fine-tuned <b>YOLO26s</b> detector at 960px achieving <b>0.677 F1@0.5</b> and <b>0.739 F1@0.3</b> (+2.2× over zero-shot VLM baselines) with an interactive Arabic RTL FastAPI demo.</sub><br/>
+      <sub><code>STACK</code> PyTorch · YOLO26s · Ultralytics · FastAPI · Roboflow</sub><br/>
+      <sub><a href="https://amir-elrifai.vercel.app/projects/6b14236fb709350c005bb821"><b>Case Study ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/amerelfalwo/shelf_gab"><b>Repository ↗</b></a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <code>03</code> &nbsp; <b>Atlas — Enterprise Vectorless RAG</b><br/>
+      <sub>Hierarchical tree-search document intelligence achieving <b>87.7% correctness</b>, <b>90.7% faithfulness</b>, and <b>1.8s avg latency</b> without embeddings or chunking.</sub><br/>
+      <sub><code>STACK</code> FastAPI · React · PostgreSQL · FastMCP · Groq · Docker</sub><br/>
+      <sub><a href="https://amir-elrifai.vercel.app/projects/6ad9ac7eb1b2b6ec8a3d993a"><b>Case Study ↗</b></a> &nbsp;·&nbsp; <a href="https://vectorless-front.vercel.app"><b>Live ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/amerelfalwo/pageindex_RAG"><b>Repository ↗</b></a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <code>04</code> &nbsp; <b>SQL-LLM — Text-to-SQL Benchmark Engine</b><br/>
+      <sub>LoRA fine-tuned <b>Qwen2.5-Coder-3B</b> lifting execution accuracy from <b>57.0% → 69.5%</b> and valid SQL from <b>89.5% → 97.5%</b> (77.5% on Chinook).</sub><br/>
+      <sub><code>STACK</code> Qwen2.5-Coder-3B · LoRA/PEFT · FastAPI · Next.js · sqlglot</sub><br/>
+      <sub><a href="https://amir-elrifai.vercel.app/projects/6ad9ac7eb1b2b6ec8a3d9938"><b>Case Study ↗</b></a> &nbsp;·&nbsp; <a href="https://huggingface.co/amer003100/qwen2.5-coder-3b-text-to-sql-lora"><b>Weights ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/amerelfalwo/SQL-LLM"><b>Repository ↗</b></a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <code>05</code> &nbsp; <b>Mnemos — Agent Cognitive Memory Engine</b><br/>
+      <sub>CoALA-based <b>4-layer memory</b> (Working, Episodic, Semantic, Procedural) for autonomous agents with prompt-injection guardrails and live topology graph.</sub><br/>
+      <sub><code>STACK</code> LangGraph · Weaviate · FastAPI · Next.js · TypeScript</sub><br/>
+      <sub><a href="https://amir-elrifai.vercel.app/projects/6ad9ac7eb1b2b6ec8a3d9937"><b>Case Study ↗</b></a> &nbsp;·&nbsp; <a href="https://rapid-geode-upm1g2t.vercel.app"><b>Live ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/amerelfalwo/agentic_memory"><b>Repository ↗</b></a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <code>06</code> &nbsp; <b>E-Commerce Support RAG &amp; pgvector</b><br/>
+      <sub>Production RAG backend built on PostgreSQL <b>pgvector</b> with HNSW indexing and hybrid sparse-dense retrieval for customer support automation.</sub><br/>
+      <sub><code>STACK</code> Python · PostgreSQL · pgvector · LangChain · FastAPI</sub><br/>
+      <sub><a href="https://amir-elrifai.vercel.app/projects/6ad9ac7eb1b2b6ec8a3d9945"><b>Case Study ↗</b></a> &nbsp;·&nbsp; <a href="https://rag-postgresql.vercel.app/"><b>Live ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/amerelfalwo/RAG_PostgreSQL"><b>Repository ↗</b></a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <code>07</code> &nbsp; <b>Enterprise ERP — Clean Architecture</b><br/>
+      <sub>Multi-tenant ERP system featuring strict tenant isolation, FIFO inventory costing, JWT RBAC, and decoupled FastAPI domain layers.</sub><br/>
+      <sub><code>STACK</code> Python · FastAPI · Clean Architecture · PostgreSQL · Docker</sub><br/>
+      <sub><a href="https://amir-elrifai.vercel.app/projects/6ad9ac7eb1b2b6ec8a3d993b"><b>Case Study ↗</b></a> &nbsp;·&nbsp; <a href="https://erd-front.vercel.app"><b>Live ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/amerelfalwo/ERB_System"><b>Repository ↗</b></a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <code>08</code> &nbsp; <b>X_Rank — Multi-Agent Procurement</b><br/>
+      <sub>Autonomous <b>4-agent CrewAI</b> pipeline compiling multi-vendor procurement reports in under 3 minutes with strict Pydantic output contracts.</sub><br/>
+      <sub><code>STACK</code> CrewAI · Gemini · Groq · Tavily · ScrapegraphAI · Python</sub><br/>
+      <sub><a href="https://amir-elrifai.vercel.app/projects/6ad9ac7eb1b2b6ec8a3d993d"><b>Case Study ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/amerelfalwo/search_agent_crew"><b>Repository ↗</b></a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <code>09</code> &nbsp; <b>Adversarial Phishing Simulator</b><br/>
+      <sub>Bilingual (<b>Arabic &amp; English</b>) LLM conversational simulator training enterprise teams against social engineering and spear-phishing attacks.</sub><br/>
+      <sub><code>STACK</code> Python · FastAPI · Conversational AI · LLMs · Security</sub><br/>
+      <sub><a href="https://amir-elrifai.vercel.app/projects/6ad9ac7eb1b2b6ec8a3d9940"><b>Case Study ↗</b></a> &nbsp;·&nbsp; <a href="https://amirelrefai-securitychatbot.hf.space"><b>Live ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/amerelfalwo/simulation_bot"><b>Repository ↗</b></a></sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="assets/divider.svg" width="100%" alt=""/>
+</p>
+
+<p align="center">
+  <sub><code>● CREDENTIALS</code></sub><br/>
+  <strong>Verified Certifications</strong>
+</p>
+
+<table align="center" width="100%">
+  <tr>
+    <td width="50%"><code>01</code> &nbsp; <b>AI &amp; Data Science — ML Engineer</b><br/><sub>DEPI &amp; Microsoft · Jul 2026</sub></td>
+    <td width="50%"><code>02</code> &nbsp; <b>Generative AI</b><br/><sub>Microsoft · Jun 2026</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><code>03</code> &nbsp; <b>Deep Learning</b><br/><sub>NVIDIA · May 2026</sub></td>
+    <td width="50%"><code>04</code> &nbsp; <b>HCIA-AI</b><br/><sub>Huawei ICT · Apr 2026</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><code>05</code> &nbsp; <b>Technical AI Track (99%)</b><br/><sub>NTI &amp; Huawei Egypt · Apr 2026</sub></td>
+    <td width="50%"><code>06</code> &nbsp; <b>System Analysis</b><br/><sub>Microsoft · Dec 2025</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><code>07</code> &nbsp; <b>IoT Applications</b><br/><sub>NTI Summer Training · Aug 2025</sub></td>
+    <td width="50%"><code>08</code> &nbsp; <b>CCNA Routing &amp; Switching (98%)</b><br/><sub>NTI / Cisco · Jun 2025</sub></td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="assets/divider.svg" width="100%" alt=""/>
+</p>
+
+<p align="center">
+  <sub><code>● METRICS</code></sub><br/>
+  <strong>GitHub Activity</strong>
+</p>
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats-one-bice.vercel.app/api?username=amerelfalwo&show_icons=true&include_all_commits=true&count_private=true&bg_color=0B0B0C&border_color=26262A&border_radius=8&title_color=F4F4F5&icon_color=A1A1AA&text_color=D4D4D8&disable_animations=true" alt="GitHub stats"/>
+  <img height="160" src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=amerelfalwo&layout=compact&langs_count=8&bg_color=0B0B0C&border_color=26262A&border_radius=8&title_color=F4F4F5&icon_color=A1A1AA&text_color=D4D4D8&disable_animations=true" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=amerelfalwo&background=0B0B0C&border=26262A&stroke=26262A&ring=F4F4F5&fire=F4F4F5&currStreakNum=F4F4F5&sideNums=F4F4F5&currStreakLabel=A1A1AA&sideLabels=A1A1AA&dates=71717A&border_radius=8&disable_animations=true" alt="GitHub streak"/>
+</p>
+
+<p align="center">
+  <img src="assets/divider.svg" width="100%" alt=""/>
+</p>
+
+<p align="center">
+  <a href="https://amir-elrifai.vercel.app/">
+    <img src="assets/footer.svg" width="100%" alt="Amir Elrefai — AI Engineer &amp; Systems Analyst"/>
+  </a>
 </p>
