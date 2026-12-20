@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://amir-elrifai.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-F4F4F5?style=for-the-badge&logo=vercel&logoColor=0B0B0C" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/amir-elrefai-b3a3212b8/"><img src="https://img.shields.io/badge/LinkedIn-141416?style=for-the-badge&logo=linkedin&logoColor=F4F4F5" alt="LinkedIn"/></a>
-  <a href="mailto:amir.elrefai.dev@gmail.com"><img src="https://img.shields.io/badge/Email-141416?style=for-the-badge&logo=gmail&logoColor=F4F4F5" alt="Email"/></a>
+  <a href="mailto:amirelrefai79@gmail.com"><img src="https://img.shields.io/badge/Email-141416?style=for-the-badge&logo=gmail&logoColor=F4F4F5" alt="Email"/></a>
   <a href="https://x.com/Amirelfalw"><img src="https://img.shields.io/badge/X-141416?style=for-the-badge&logo=x&logoColor=F4F4F5" alt="X"/></a>
   <a href="https://www.facebook.com/amir.elref3i"><img src="https://img.shields.io/badge/Facebook-141416?style=for-the-badge&logo=facebook&logoColor=F4F4F5" alt="Facebook"/></a>
   <a href="https://www.instagram.com/amir.elref3i/"><img src="https://img.shields.io/badge/Instagram-141416?style=for-the-badge&logo=instagram&logoColor=F4F4F5" alt="Instagram"/></a>
@@ -64,54 +64,33 @@
   <thead>
     <tr>
       <th align="left" width="6%"><code>#</code></th>
-      <th align="left" width="35%">Program</th>
-      <th align="left" width="26%">Organization</th>
-      <th align="left" width="20%">Focus</th>
-      <th align="left" width="13%">Status</th>
+      <th align="left" width="32%">Program</th>
+      <th align="left" width="24%">Organization</th>
+      <th align="left" width="23%">Focus</th>
+      <th align="left" width="15%">Period</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td><code>01</code></td>
       <td><b>Natural Language Processing Internship</b></td>
-      <td>Elevvo (Elevvo Pathways)</td>
-      <td><sub>Transformers · Sequence Modeling</sub></td>
-      <td><code>●&nbsp;Active</code></td>
+      <td>Elevvo</td>
+      <td><sub>Transformers · QA · RAG · PEFT · Text-to-SQL</sub></td>
+      <td><code>2026</code></td>
     </tr>
     <tr>
       <td><code>02</code></td>
-      <td><b>ML Engineer Intern (AI Fluent Track)</b></td>
-      <td>FlyRank AI</td>
-      <td><sub>GenAI · GEO · FastAPI</sub></td>
-      <td><code>●&nbsp;Active</code></td>
+      <td><b>Microsoft Machine Learning Engineer Track</b></td>
+      <td>Digital Egypt Pioneers (DEPI)</td>
+      <td><sub>ML · Deep Learning · CV · NLP · Azure MLOps</sub></td>
+      <td><code>2025–2026</code></td>
     </tr>
     <tr>
       <td><code>03</code></td>
-      <td><b>LLMOps (Large Language Model Operations)</b></td>
-      <td>DeepLearning.AI &amp; Google Cloud</td>
-      <td><sub>SFT · CI/CD · GCP Monitoring</sub></td>
-      <td><sub>Completed</sub></td>
-    </tr>
-    <tr>
-      <td><code>04</code></td>
-      <td><b>Natural Language Solutions in Azure</b></td>
-      <td>Microsoft Azure / Learn</td>
-      <td><sub>Conversational AI · Azure AI</sub></td>
-      <td><sub>Completed</sub></td>
-    </tr>
-    <tr>
-      <td><code>05</code></td>
-      <td><b>AI Workflow Automation with n8n</b></td>
-      <td>Google Developer Groups (GDG)</td>
-      <td><sub>Event-Driven Agentic Flows</sub></td>
-      <td><sub>Completed</sub></td>
-    </tr>
-    <tr>
-      <td><code>06</code></td>
-      <td><b>Applied Data Science, DL &amp; MLOps Track</b></td>
-      <td>Digital Egypt Pioneers (DEPI)</td>
-      <td><sub>Deep Learning · CV · MLOps</sub></td>
-      <td><sub>Completed</sub></td>
+      <td><b>AI Fluency Training</b></td>
+      <td>FlyRank AI</td>
+      <td><sub>Applied AI Tools · Anthropic AI Fluency</sub></td>
+      <td><code>Jul–Oct 2026</code></td>
     </tr>
   </tbody>
 </table>
